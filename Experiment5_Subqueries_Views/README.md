@@ -1,5 +1,11 @@
 # Experiment 5: Subqueries and Views
 
+## NAME: HEMAVARSHINI A
+
+## REG NO: 212225040127
+
+## DATE: 6/12/2026
+
 ## AIM
 To study and implement subqueries and views.
 
@@ -37,124 +43,43 @@ DROP VIEW view_name;
 ```
 
 **Question 1**
---
--- Paste Question 1 here
+<img width="863" height="412" alt="image" src="https://github.com/user-attachments/assets/378d45b9-a488-4006-89a2-b3bf01892012" />
 
-```sql
--- Paste your SQL code below for Question 1
-```
-
-**Output:**
-
-![Output1](output.png)
 
 **Question 2**
----
--- Paste Question 2 here
+<img width="757" height="457" alt="image" src="https://github.com/user-attachments/assets/2122f189-26b5-40f4-8882-5c0745f7ae2c" />
 
-```sql
--- Paste your SQL code below for Question 2
-```
-
-**Output:**
-
-![Output2](output.png)
 
 **Question 3**
----
--- Paste Question 3 here
+<img width="766" height="322" alt="image" src="https://github.com/user-attachments/assets/41cfc809-6ba4-4177-ac92-3d4825a4921a" />
 
-```sql
--- Paste your SQL code below for Question 3
-```
-
-**Output:**
-
-![Output3](output.png)
 
 **Question 4**
----
--- Paste Question 4 here
+<img width="861" height="470" alt="image" src="https://github.com/user-attachments/assets/c206aa2d-0e43-4b9b-8f21-c22b748d474f" />
 
-```sql
--- Paste your SQL code below for Question 4
-```
-
-**Output:**
-
-![Output4](output.png)
 
 **Question 5**
----
--- Paste Question 5 here
+<img width="862" height="397" alt="image" src="https://github.com/user-attachments/assets/c8e71b54-0c90-44ba-aef3-8ce0df67724e" />
 
-```sql
--- Paste your SQL code below for Question 5
-```
-
-**Output:**
-
-![Output5](output.png)
 
 **Question 6**
----
--- Paste Question 6 here
+<img width="908" height="445" alt="image" src="https://github.com/user-attachments/assets/6a96f213-40e9-45a7-822a-5abccc8f0ec6" />
 
-```sql
--- Paste your SQL code below for Question 6
-```
-
-**Output:**
-
-![Output6](output.png)
 
 **Question 7**
----
--- Paste Question 7 here
-
-```sql
--- Paste your SQL code below for Question 7
-```
-
-**Output:**
-
-![Output7](output.png)
+<img width="917" height="431" alt="image" src="https://github.com/user-attachments/assets/56ce6ead-6317-478f-94c2-db8f19440787" />
 
 **Question 8**
----
--- Paste Question 8 here
+<img width="917" height="621" alt="image" src="https://github.com/user-attachments/assets/9fb53ff6-a889-4561-b042-2d91cd608aa4" />
 
-```sql
--- Paste your SQL code below for Question 8
-```
-
-**Output:**
-
-![Output8](output.png)
 
 **Question 9**
----
--- Paste Question 9 here
+<img width="857" height="412" alt="image" src="https://github.com/user-attachments/assets/3a02796c-e233-4725-87a8-ad74d5f8b66f" />
 
-```sql
--- Paste your SQL code below for Question 9
-```
-
-**Output:**
-
-![Output9](output.png)
 
 **Question 10**
----
--- Paste Question 10 here
+<img width="747" height="237" alt="image" src="https://github.com/user-attachments/assets/ebfd5ae7-1990-4b6b-8d32-078da472cdb7" />
 
-```sql
--- Paste your SQL code below for Question 10
-```
-
-**Output:**
-
-![Output10](output.png)
 
 
 ## RESULT
