@@ -1,5 +1,11 @@
 # Experiment 9: PL/SQL – Procedures and Functions
 
+## NAME: HEMAVARSHINI A
+
+## REGNO: 212225040127
+
+## DATE: 6/12/2026
+
 ## AIM
 To understand and implement procedures and functions in PL/SQL for performing various operations such as calculations, decision-making, and looping.
 
@@ -62,6 +68,7 @@ Key Differences:
 
 **Expected Output:**  
 Square of 6 is 36
+<img width="732" height="195" alt="image" src="https://github.com/user-attachments/assets/1ee50257-378e-4cf2-a789-e77e072d80d2" />
 
 ---
 
@@ -76,6 +83,7 @@ Square of 6 is 36
 
 **Expected Output:**  
 Factorial of 5 is 120
+<img width="645" height="226" alt="image" src="https://github.com/user-attachments/assets/c2d85094-a961-49cf-a68c-6bf4a14842e6" />
 
 ---
 
@@ -89,6 +97,7 @@ Factorial of 5 is 120
 
 **Expected Output:**  
 12 is Even
+<img width="746" height="180" alt="image" src="https://github.com/user-attachments/assets/d385c2e9-e643-4ee0-96ec-1e9ce15adca0" />
 
 ---
 
@@ -103,6 +112,7 @@ Factorial of 5 is 120
 
 **Expected Output:**  
 Reversed number of 1234 is 4321
+<img width="830" height="262" alt="image" src="https://github.com/user-attachments/assets/9c4d4181-18a9-4ebc-905f-0c48db36a19f" />
 
 ---
 
@@ -121,6 +131,7 @@ Multiplication table of 5:
 5 x 3 = 15  
 ...  
 5 x 10 = 50
+<img width="565" height="451" alt="image" src="https://github.com/user-attachments/assets/8bcfa664-8dc4-419b-8d63-770dee50d2e3" />
 
 ## RESULT
 Thus, the PL/SQL programs using procedures and functions were written, compiled, and executed successfully.
