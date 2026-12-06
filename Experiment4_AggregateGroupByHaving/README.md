@@ -1,5 +1,11 @@
 # Experiment 4: Aggregate Functions, Group By and Having Clause
 
+## NAME: HEMAVARSHINI A
+
+## REGNO: 21225040127
+
+## DATE: 6/12/2026
+
 ## AIM
 To study and implement aggregate functions, GROUP BY, and HAVING clause with suitable examples.
 
@@ -37,124 +43,40 @@ HAVING condition;
 ```
 
 **Question 1**
---
--- Paste Question 1 here
+<img width="643" height="226" alt="image" src="https://github.com/user-attachments/assets/06bb7951-a0dd-4ed8-b4fe-bbd0da9a0959" />
 
-```sql
--- Paste your SQL code below for Question 1
-```
-
-**Output:**
-
-![Output1](output.png)
 
 **Question 2**
----
--- Paste Question 2 here
+<img width="771" height="213" alt="image" src="https://github.com/user-attachments/assets/0fe3e3fc-2216-4c42-b59c-d7bde34191e9" />
 
-```sql
--- Paste your SQL code below for Question 2
-```
-
-**Output:**
-
-![Output2](output.png)
 
 **Question 3**
----
--- Paste Question 3 here
+<img width="726" height="222" alt="image" src="https://github.com/user-attachments/assets/6f320861-a762-4eb8-91ed-bb58c955d66f" />
 
-```sql
--- Paste your SQL code below for Question 3
-```
-
-**Output:**
-
-![Output3](output.png)
 
 **Question 4**
----
--- Paste Question 4 here
+<img width="720" height="518" alt="image" src="https://github.com/user-attachments/assets/41025316-770e-4317-921b-93236af189e3" />
 
-```sql
--- Paste your SQL code below for Question 4
-```
-
-**Output:**
-
-![Output4](output.png)
 
 **Question 5**
----
--- Paste Question 5 here
-
-```sql
--- Paste your SQL code below for Question 5
-```
-
-**Output:**
-
-![Output5](output.png)
+<img width="682" height="222" alt="image" src="https://github.com/user-attachments/assets/a0c81ef6-3416-4a0d-b164-fbcbaa5d031c" />
 
 **Question 6**
----
--- Paste Question 6 here
-
-```sql
--- Paste your SQL code below for Question 6
-```
-
-**Output:**
-
-![Output6](output.png)
+<img width="1042" height="337" alt="image" src="https://github.com/user-attachments/assets/04ea9958-f87c-4ba2-b460-30d20a0a15e3" />
 
 **Question 7**
----
--- Paste Question 7 here
-
-```sql
--- Paste your SQL code below for Question 7
-```
-
-**Output:**
-
-![Output7](output.png)
+<img width="945" height="368" alt="image" src="https://github.com/user-attachments/assets/fb38d3e3-5fc0-413e-87d2-7ccc2d5a201b" />
 
 **Question 8**
----
--- Paste Question 8 here
-
-```sql
--- Paste your SQL code below for Question 8
-```
-
-**Output:**
-
-![Output8](output.png)
+<img width="932" height="661" alt="image" src="https://github.com/user-attachments/assets/a13447f5-138f-45d8-b392-9b57bfd63f44" />
 
 **Question 9**
----
--- Paste Question 9 here
 
-```sql
--- Paste your SQL code below for Question 9
-```
-
-**Output:**
-
-![Output9](output.png)
+<img width="971" height="330" alt="image" src="https://github.com/user-attachments/assets/03bb7d22-730d-4ae4-beea-222ac3125d1b" />
 
 **Question 10**
----
--- Paste Question 10 here
+<img width="917" height="310" alt="image" src="https://github.com/user-attachments/assets/66ea8b2d-e408-4f86-8aa6-ec1ac2abaa80" />
 
-```sql
--- Paste your SQL code below for Question 10
-```
-
-**Output:**
-
-![Output10](output.png)
 
 
 ## RESULT
