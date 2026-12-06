@@ -1,5 +1,11 @@
 # Experiment 2: DDL Commands
 
+## NAME: HEMAVARSHINI A
+
+## REFNO : 212225040127
+
+## DATE: 6/12/2026
+
 ## AIM
 To study and implement DDL commands and different types of constraints.
 
@@ -105,7 +111,8 @@ CREATE TABLE Table_Name (
 
 **Question 1**
 --
--- Paste Question 1 here
+<img width="855" height="38" alt="image" src="https://github.com/user-attachments/assets/4c87eef2-ffe3-47e1-9efc-f88babe8dacc" />
+
 
 ```sql
 -- Paste your SQL code below for Question 1
@@ -113,11 +120,13 @@ CREATE TABLE Table_Name (
 
 **Output:**
 
-![Output1](output.png)
+<img width="402" height="192" alt="image" src="https://github.com/user-attachments/assets/1cdf4241-c8bd-48ad-b96b-3099bd2bbe63" />
+
 
 **Question 2**
 ---
--- Paste Question 2 here
+<img width="1012" height="12" alt="image" src="https://github.com/user-attachments/assets/b319ef40-70ff-442e-87f4-f56908204bc3" />
+
 
 ```sql
 -- Paste your SQL code below for Question 2
@@ -125,11 +134,13 @@ CREATE TABLE Table_Name (
 
 **Output:**
 
-![Output2](output.png)
+<img width="395" height="92" alt="image" src="https://github.com/user-attachments/assets/002330bb-719e-4641-8c73-c84704c10426" />
+
 
 **Question 3**
 ---
--- Paste Question 3 here
+<img width="978" height="37" alt="image" src="https://github.com/user-attachments/assets/bc4e8dea-b595-4e9b-9a02-6cc0039e60cf" />
+
 
 ```sql
 -- Paste your SQL code below for Question 3
@@ -137,91 +148,46 @@ CREATE TABLE Table_Name (
 
 **Output:**
 
-![Output3](output.png)
+<img width="427" height="92" alt="image" src="https://github.com/user-attachments/assets/f5d697cb-2e0e-4173-b643-fc7e4cb371c1" />
+
 
 **Question 4**
----
--- Paste Question 4 here
 
-```sql
--- Paste your SQL code below for Question 4
-```
+<img width="822" height="210" alt="image" src="https://github.com/user-attachments/assets/4c942732-8e3c-4584-ba0b-c1807679f20b" />
 
-**Output:**
-
-![Output4](output.png)
 
 **Question 5**
----
--- Paste Question 5 here
 
-```sql
--- Paste your SQL code below for Question 5
-```
+<img width="983" height="225" alt="image" src="https://github.com/user-attachments/assets/895a2da1-ed40-4cbe-934f-3035e7f2f076" />
 
-**Output:**
-
-![Output5](output.png)
 
 **Question 6**
 ---
--- Paste Question 6 here
 
-```sql
--- Paste your SQL code below for Question 6
-```
+<img width="1082" height="220" alt="image" src="https://github.com/user-attachments/assets/a4a81d34-abce-409f-b842-76e78b5d23bc" />
 
-**Output:**
-
-![Output6](output.png)
 
 **Question 7**
 ---
--- Paste Question 7 here
 
-```sql
--- Paste your SQL code below for Question 7
-```
+<img width="1112" height="245" alt="image" src="https://github.com/user-attachments/assets/0c93cddb-0069-4704-9d2a-1f9e2bd30fa8" />
 
-**Output:**
 
-![Output7](output.png)
 
 **Question 8**
 ---
--- Paste Question 8 here
 
-```sql
--- Paste your SQL code below for Question 8
-```
-
-**Output:**
-
-![Output8](output.png)
+<img width="1098" height="306" alt="image" src="https://github.com/user-attachments/assets/209e9ace-a13b-4bda-9aa4-cd950cb07ed1" />
 
 **Question 9**
----
--- Paste Question 9 here
 
-```sql
--- Paste your SQL code below for Question 9
-```
+<img width="1053" height="251" alt="image" src="https://github.com/user-attachments/assets/160da916-6df3-4627-bf5e-21b51a012d5f" />
 
-**Output:**
-
-![Output9](output.png)
 
 **Question 10**
----
--- Paste Question 10 here
 
-```sql
--- Paste your SQL code below for Question 10
-```
+<img width="1060" height="238" alt="image" src="https://github.com/user-attachments/assets/8d98931e-3314-4f61-a8d2-e584d8323693" />
 
-**Output:**
-
-![Output10](output.png)
 
 
 ## RESULT
