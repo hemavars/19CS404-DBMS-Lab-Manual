@@ -1,5 +1,11 @@
 # Experiment 3: DML Commands
 
+## NAME: HEMAVARSHINI A
+
+## REGNO: 212225040127
+
+## DATE: 6/12/2026
+
 ## AIM
 To study and implement DML (Data Manipulation Language) commands.
 
@@ -46,124 +52,41 @@ Used to retrieve records from a table.
 SELECT column1, column2 FROM table_name WHERE condition;
 ```
 **Question 1**
---
--- Paste Question 1 here
+<img width="1106" height="346" alt="image" src="https://github.com/user-attachments/assets/5cb9a627-76ac-40cb-83c9-9f135782d229" />
 
-```sql
--- Paste your SQL code below for Question 1
-```
-
-**Output:**
-
-![Output1](output.png)
 
 **Question 2**
----
--- Paste Question 2 here
+<img width="1065" height="486" alt="image" src="https://github.com/user-attachments/assets/605fa3fd-b6ea-46a4-8904-cd1353e4e66d" />
 
-```sql
--- Paste your SQL code below for Question 2
-```
-
-**Output:**
-
-![Output2](output.png)
 
 **Question 3**
----
--- Paste Question 3 here
-
-```sql
--- Paste your SQL code below for Question 3
-```
-
-**Output:**
-
-![Output3](output.png)
+<img width="1071" height="572" alt="image" src="https://github.com/user-attachments/assets/470ad79e-ce68-43c2-ae01-1641089e4dab" />
 
 **Question 4**
----
--- Paste Question 4 here
+<img width="922" height="446" alt="image" src="https://github.com/user-attachments/assets/0a6a3cdb-07c4-4ef3-b917-1f03a542cc7d" />
 
-```sql
--- Paste your SQL code below for Question 4
-```
-
-**Output:**
-
-![Output4](output.png)
 
 **Question 5**
----
--- Paste Question 5 here
+<img width="918" height="452" alt="image" src="https://github.com/user-attachments/assets/0d16df71-8960-4316-bc17-f9a86c7ca697" />
 
-```sql
--- Paste your SQL code below for Question 5
-```
-
-**Output:**
-
-![Output5](output.png)
 
 **Question 6**
----
--- Paste Question 6 here
-
-```sql
--- Paste your SQL code below for Question 6
-```
-
-**Output:**
-
-![Output6](output.png)
+<img width="921" height="391" alt="image" src="https://github.com/user-attachments/assets/fb51c243-2e1f-494c-9bad-b520fad4e2e7" />
 
 **Question 7**
----
--- Paste Question 7 here
+<img width="940" height="197" alt="image" src="https://github.com/user-attachments/assets/2daab74c-f4a3-4fad-8e31-8c36dbbfad4d" />
 
-```sql
--- Paste your SQL code below for Question 7
-```
-
-**Output:**
-
-![Output7](output.png)
 
 **Question 8**
----
--- Paste Question 8 here
+<img width="731" height="190" alt="image" src="https://github.com/user-attachments/assets/171686dd-6a2c-4307-8762-f16a40fd75ce" />
 
-```sql
--- Paste your SQL code below for Question 8
-```
-
-**Output:**
-
-![Output8](output.png)
 
 **Question 9**
----
--- Paste Question 9 here
-
-```sql
--- Paste your SQL code below for Question 9
-```
-
-**Output:**
-
-![Output9](output.png)
+<img width="663" height="182" alt="image" src="https://github.com/user-attachments/assets/9f4563e1-a92a-439b-81c4-ae858db36379" />
 
 **Question 10**
----
--- Paste Question 10 here
+<img width="677" height="197" alt="image" src="https://github.com/user-attachments/assets/18095a7f-7914-497e-8768-73ccb937e893" />
 
-```sql
--- Paste your SQL code below for Question 10
-```
-
-**Output:**
-
-![Output10](output.png)
 
 ## RESULT
 Thus, the SQL queries to implement DML commands have been executed successfully.
