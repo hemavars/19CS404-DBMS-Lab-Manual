@@ -1,5 +1,11 @@
 # Experiment 8: PL/SQL Cursor Programs
 
+## NAME: HEMAVARSHINI A
+
+## REGNO: 21225040127
+
+## DATE: 6/12/2026
+
 ## AIM
 To write and execute PL/SQL programs using cursors and exception handling to manage runtime errors effectively and display appropriate messages.
 
@@ -77,7 +83,8 @@ END;
 - Implement exception handling to catch the relevant exceptions and display appropriate messages.
 
 **Output:**  
-The program should display the employee details or an error message.
+<img width="500" height="190" alt="image" src="https://github.com/user-attachments/assets/d3c86c1a-7f53-48ec-97f6-87d38a34d8f5" />
+
 
 ---
 
@@ -96,7 +103,8 @@ The program should display the employee details or an error message.
 - Implement exception handling to catch and display relevant error messages.
 
 **Output:**  
-The program should display the employee details within the specified salary range or an error message if no data is found.
+<img width="427" height="155" alt="image" src="https://github.com/user-attachments/assets/00841063-a9b5-4158-8869-1c1082f1a49d" />
+
 
 ---
 
@@ -115,7 +123,8 @@ The program should display the employee details within the specified salary rang
 - Implement exception handling to catch the relevant exceptions.
 
 **Output:**  
-The program should display employee names with their department numbers or the appropriate error message if no data is found.
+<img width="610" height="167" alt="image" src="https://github.com/user-attachments/assets/e9ccc9d2-2ee1-49af-a116-f7a882f979f2" />
+
 
 ---
 
@@ -134,7 +143,8 @@ The program should display employee names with their department numbers or the a
 - Implement exception handling to catch the relevant exceptions and display appropriate messages.
 
 **Output:**  
-The program should display employee records or the appropriate error message if no data is found.
+<img width="567" height="145" alt="image" src="https://github.com/user-attachments/assets/88ae7040-6b47-4098-aa1c-d0333b8336fa" />
+
 
 ---
 
@@ -153,7 +163,8 @@ The program should display employee records or the appropriate error message if 
 - Implement exception handling to handle `NO_DATA_FOUND` or other errors that may occur.
 
 **Output:**  
-The program should update employee salaries and display a message, or it should display an error message if no data is found.
+<img width="582" height="98" alt="image" src="https://github.com/user-attachments/assets/f4a5032d-eb5b-4170-ba9f-a7e5122384ab" />
+
 
 ---
 
