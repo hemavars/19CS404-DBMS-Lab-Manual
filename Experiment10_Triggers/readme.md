@@ -1,5 +1,11 @@
 # Experiment 10: PL/SQL – Triggers
 
+## NAME : HEMAVARSHINI A
+
+## DATE: 10/12/2026
+
+## REF NO: 212225040127
+
 ## AIM
 To write and execute PL/SQL trigger programs for automating actions in response to specific table events like INSERT, UPDATE, or DELETE.
 
@@ -31,7 +37,8 @@ END;
 - Write an **AFTER INSERT** trigger on the `employees` table to log the new data into the `employee_log` table.
 
 **Expected Output:**
-- A new entry is added to the `employee_log` table each time a new record is inserted into the `employees` table.
+<img width="767" height="152" alt="image" src="https://github.com/user-attachments/assets/a1c9b0c8-9043-4d2d-832c-70aa7be9f972" />
+
 
 ---
 
@@ -40,8 +47,8 @@ END;
 - Write a **BEFORE DELETE** trigger on the `sensitive_data` table.
 - Use `RAISE_APPLICATION_ERROR` to prevent deletion and issue a custom error message.
 
-**Expected Output:**
-- If an attempt is made to delete a record from `sensitive_data`, an error message is raised, e.g., `ERROR: Deletion not allowed on this table.`
+**Expected Output:**<img width="778" height="70" alt="image" src="https://github.com/user-attachments/assets/ef5d257f-7153-4920-868b-0579e5a4edbf" />
+
 
 ---
 
@@ -51,7 +58,8 @@ END;
 - Write a **BEFORE UPDATE** trigger on the `products` table to set the `last_modified` column to the current timestamp whenever an update occurs.
 
 **Expected Output:**
-- The `last_modified` column in the `products` table is updated automatically to the current date and time when any record is updated.
+<img width="641" height="147" alt="image" src="https://github.com/user-attachments/assets/2e9ae332-d045-4dde-8cf7-00f71a82295a" />
+
 
 ---
 
@@ -61,7 +69,8 @@ END;
 - Write an **AFTER UPDATE** trigger on the `customer_orders` table to increment the counter in the `audit_log` table every time a record is updated.
 
 **Expected Output:**
-- The `audit_log` table will maintain a count of how many updates have been made to the `customer_orders` table.
+<img width="780" height="157" alt="image" src="https://github.com/user-attachments/assets/00575432-a06a-4487-9f6d-6d454024d1a2" />
+
 
 ---
 
@@ -71,7 +80,7 @@ END;
 - If the condition is not met, raise an error to prevent the insert.
 
 **Expected Output:**
-- If the inserted salary in the `employees` table is below the condition (e.g., salary < 3000), the insert operation is blocked, and an error message is raised, such as: `ERROR: Salary below minimum threshold.`
+<img width="517" height="135" alt="image" src="https://github.com/user-attachments/assets/e7ed4752-9590-4758-9591-f9c0190d1c8c" />
 
 ## RESULT
 Thus, the PL/SQL trigger programs were written and executed successfully.
