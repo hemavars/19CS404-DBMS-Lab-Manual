@@ -1,5 +1,11 @@
 # Experiment 6: Joins
 
+## NAME : HEMAVARSHINI A
+
+## DATE: 10/12/2026
+
+## REF NO: 21225040127
+
 ## AIM
 To study and implement different types of joins.
 
@@ -62,7 +68,8 @@ ON table1.column = table2.column;
 
 **Output:**
 
-![Output1](output.png)
+<img width="220" height="57" alt="image" src="https://github.com/user-attachments/assets/48b45554-5587-4f9b-91a2-8b1ef2613299" />
+
 
 **Question 2**
 ---
@@ -74,7 +81,8 @@ ON table1.column = table2.column;
 
 **Output:**
 
-![Output2](output.png)
+<img width="217" height="60" alt="image" src="https://github.com/user-attachments/assets/7fb06199-020f-45fa-aa60-9ad2ed32920a" />
+
 
 **Question 3**
 ---
@@ -85,8 +93,8 @@ ON table1.column = table2.column;
 ```
 
 **Output:**
+<img width="242" height="65" alt="image" src="https://github.com/user-attachments/assets/0ea8a474-ab9d-4ab4-9b04-666ce1e1927d" />
 
-![Output3](output.png)
 
 **Question 4**
 ---
@@ -98,7 +106,8 @@ ON table1.column = table2.column;
 
 **Output:**
 
-![Output4](output.png)
+<img width="235" height="62" alt="image" src="https://github.com/user-attachments/assets/82b0f057-6a41-4aab-8884-217857092e76" />
+
 
 **Question 5**
 ---
@@ -110,7 +119,8 @@ ON table1.column = table2.column;
 
 **Output:**
 
-![Output5](output.png)
+<img width="207" height="75" alt="image" src="https://github.com/user-attachments/assets/9a9ddca6-ec1f-4674-8b38-02c570566a34" />
+
 
 **Question 6**
 ---
@@ -121,8 +131,8 @@ ON table1.column = table2.column;
 ```
 
 **Output:**
+<img width="392" height="115" alt="image" src="https://github.com/user-attachments/assets/98451061-ca12-4fdb-8712-fb21b6259d1b" />
 
-![Output6](output.png)
 
 **Question 7**
 ---
@@ -133,8 +143,8 @@ ON table1.column = table2.column;
 ```
 
 **Output:**
+<img width="627" height="296" alt="image" src="https://github.com/user-attachments/assets/628ff7a5-e48b-4349-b98b-aff2dae7fa65" />
 
-![Output7](output.png)
 
 **Question 8**
 ---
@@ -145,8 +155,8 @@ ON table1.column = table2.column;
 ```
 
 **Output:**
+<img width="442" height="127" alt="image" src="https://github.com/user-attachments/assets/9192598b-6eca-43e7-a1c9-09f5ad0920e2" />
 
-![Output8](output.png)
 
 **Question 9**
 ---
@@ -156,9 +166,8 @@ ON table1.column = table2.column;
 -- Paste your SQL code below for Question 9
 ```
 
-**Output:**
+**Output:**<img width="735" height="111" alt="image" src="https://github.com/user-attachments/assets/da55b410-9575-4a90-9ac8-6eff05e5f6d8" />
 
-![Output9](output.png)
 
 **Question 10**
 ---
@@ -169,8 +178,8 @@ ON table1.column = table2.column;
 ```
 
 **Output:**
+<img width="686" height="138" alt="image" src="https://github.com/user-attachments/assets/28656dfe-913d-41db-9e2b-916ab3e1f9c2" />
 
-![Output10](output.png)
 
 
 ## RESULT
